@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc">
+  <title id="title">Tidelift ending its Lifter maintainer programme</title>
+  <desc id="desc">A stylised evidence card showing Tidelift ending its Lifter maintainer-payment programme on 31 December 2026, two years after Sonar acquired Tidelift.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="600" fill="url(#bg)"/>
+  <circle cx="1180" cy="110" r="180" fill="#fde68a" opacity="0.55"/>
+  <circle cx="170" cy="520" r="140" fill="#fecdd3" opacity="0.75"/>
+
+  <rect x="115" y="75" width="1170" height="450" rx="34" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="115" y="75" width="1170" height="12" rx="34" fill="url(#accent)"/>
+
+  <text x="165" y="145" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Tidelift Lifter Programme</text>
+  <text x="165" y="185" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" fill="#475569">Enterprise-funded maintainer assurances · 2017–2026</text>
+
+  <rect x="975" y="125" width="225" height="40" rx="20" fill="#fee2e2" stroke="#fecdd3"/>
+  <text x="1087.5" y="152" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#9f1239">ENDING DEC 31</text>
+
+  <text x="165" y="268" font-family="Space Grotesk, Arial, sans-serif" font-size="48" font-weight="700" fill="#111827">Nine years of paid assurance. Ended.</text>
+
+  <!-- Timeline boxes -->
+  <rect x="165" y="308" width="340" height="120" rx="22" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="195" y="348" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e40af">2017 · The bargain</text>
+  <text x="195" y="382" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" fill="#475569">Enterprises paid lifters to</text>
+  <text x="195" y="410" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" fill="#475569">verify licences &amp; security</text>
+
+  <rect x="535" y="308" width="340" height="120" rx="22" fill="#fef3c7" stroke="#fde68a"/>
+  <text x="565" y="348" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#92400e">Dec 2024 · Sonar buys Tidelift</text>
+  <text x="565" y="382" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" fill="#475569">55% more likely to follow</text>
+  <text x="565" y="410" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" fill="#475569">critical security practices</text>
+
+  <rect x="905" y="308" width="340" height="120" rx="22" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="935" y="348" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#9f1239">Dec 31, 2026 · Sunset</text>
+  <text x="935" y="382" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" fill="#475569">Lifter payouts terminate;</text>
+  <text x="935" y="410" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" fill="#475569">no replacement announced</text>
+
+  <rect x="165" y="450" width="1080" height="50" rx="16" fill="#fff1f2" stroke="#fecdd3"/>
+  <text x="705" y="482" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#9f1239">"While we don't have a new program to announce today..." — Tidelift termination notice</text>
+</svg>

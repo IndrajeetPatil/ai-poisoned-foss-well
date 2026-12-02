@@ -623,6 +623,47 @@ By January 2026, framework usage was still rising. But documentation traffic had
 
 Now, I want to be careful here. The traffic drop could also stem from AI-powered search more broadly, market saturation, or competitors. AI isn't necessarily the sole cause. But the pattern is real: when the intermediary between user and documentation is an AI model, the economics of docs-led open source break down.
 :::
+## When paid stewardship ends {.smaller}
+
+:::: {.columns}
+
+::: {.column width="65%"}
+
+![](media/evidence/tidelift-lifter-shutdown.svg){.artifact width="750" height="420" fig-alt="Stylised evidence card showing Tidelift ending its Lifter maintainer-payment programme on 31 December 2026, two years after Sonar acquired Tidelift"}
+
+:::
+
+::: {.column width="35%"}
+
+::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
+**What `Tidelift` paid for:** Enterprises funded "lifters" to verify **licences, release access, security triage, and fixes** — making paid maintainers **55%** more likely to uphold security practices.
+:::
+
+::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; font-size: 0.78em;"}
+**Why LLMs strain the bargain:** AI-assisted PRs blur authorship, licence provenance, and bug risk — making those human assurances harder to assess just as `Sonar` ends Lifter payouts on **31 December 2026** with no replacement.
+:::
+
+:::
+
+::::
+
+::: {style="text-align: center; font-size: 0.48em; margin-top: 0.55em; color: #666;"}
+Sources: [`Tidelift` Lifter tasks](https://support.tidelift.com/for-maintainers/lifter-tasks/lifter-tasks-overview/) · [`Sonar` acquires `Tidelift` (2024)](https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/) · [`ransack` #1816 notice](https://github.com/activerecord-hackery/ransack/issues/1816)
+:::
+
+::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.55em; color: #444;"}
+**Boundary:** `Tidelift`'s notice gave no reason for ending the programme. The structural squeeze is clear: LLMs make human-verified supply-chain assurances harder to assess right as direct pay for doing that work disappears.
+:::
+
+::: {.notes}
+It's not just indirect, docs-led business models that are under strain. Direct maintainer sponsorship is colliding with the same LLM problem.
+
+Since 2017, Tidelift tried to solve open-source reciprocity by paying maintainers — "lifters" — to maintain and attest to concrete supply-chain standards: verifying licences, locking down release access, triaging vulnerabilities, and shipping fixed releases. When Sonar acquired Tidelift in December 2024, it highlighted Tidelift's finding that paid maintainers are 55 percent more likely to follow critical security practices.
+
+Look at what happens when LLM-assisted pull requests enter that picture. Every promise Tidelift paid maintainers to verify — who wrote the code, whether the licence is clean, whether a security patch is sound — becomes dramatically harder to assess when contributions are AI-generated. At the same time, Tidelift notified maintainers that the Lifter programme itself terminates on December 31, 2026, with no replacement announced.
+
+Tidelift's notice didn't state a reason for ending the programme. But the squeeze on FOSS reciprocity is unmistakable: human verification of dependencies is getting harder and costlier under LLMs, right as one of the few institutional programmes that paid maintainers to do it disappears.
+:::
 ## Open source as a liability {style="font-size: 0.8em;"}
 
 :::: {.columns}
