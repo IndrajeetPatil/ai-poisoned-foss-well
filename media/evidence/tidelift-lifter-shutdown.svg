@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc">
+  <title id="title">Tidelift ending its Lifter maintainer programme</title>
+  <desc id="desc">A stylised evidence card in the deck's diagnostic palette showing Tidelift ending its Lifter maintainer-payment programme on 31 December 2026, two years after Sonar acquired Tidelift.</desc>
+  <defs>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M 46 0 L 0 0 0 46" fill="none" stroke="#082629" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7a2f"/>
+      <stop offset="100%" stop-color="#e520e9"/>
+    </linearGradient>
+    <filter id="hard-shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="6" dy="6" stdDeviation="0" flood-color="#082629" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="600" fill="#fbffea"/>
+  <rect width="1400" height="600" fill="url(#grid)"/>
+
+  <!-- Main paper card -->
+  <rect x="90" y="65" width="1220" height="470" rx="8" fill="#f7fbdf" stroke="#082629" stroke-opacity="0.28" stroke-width="1.5" filter="url(#hard-shadow)"/>
+
+  <text x="140" y="130" font-family="Bricolage Grotesque, IBM Plex Sans, sans-serif" font-size="30" font-weight="700" fill="#082629">Tidelift Lifter Programme</text>
+  <text x="140" y="166" font-family="IBM Plex Sans, sans-serif" font-size="22" fill="#294448">Enterprise-funded maintainer assurances · 2017–2026</text>
+
+  <rect x="1030" y="106" width="230" height="40" rx="8" fill="#ff5c73" fill-opacity="0.16" stroke="#082629" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="1145" y="133" text-anchor="middle" font-family="IBM Plex Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="18" font-weight="600" fill="#082629">ENDING DEC 31</text>
+
+  <text x="140" y="246" font-family="Bricolage Grotesque, IBM Plex Sans, sans-serif" font-size="48" font-weight="700" fill="#082629">Nine years of paid assurance. Ended.</text>
+  <rect x="140" y="272" width="140" height="4" fill="url(#accent)"/>
+
+  <!-- Timeline cards -->
+  <rect x="140" y="306" width="350" height="122" rx="8" fill="#72d4ff" fill-opacity="0.14" stroke="#082629" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="166" y="346" font-family="IBM Plex Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="17" font-weight="600" fill="#082629">2017 · THE BARGAIN</text>
+  <text x="166" y="380" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">Enterprises paid lifters to</text>
+  <text x="166" y="408" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">verify licences &amp; security</text>
+
+  <rect x="525" y="306" width="350" height="122" rx="8" fill="#f8bd4b" fill-opacity="0.16" stroke="#082629" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="551" y="346" font-family="IBM Plex Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="17" font-weight="600" fill="#082629">DEC 2024 · SONAR BUYS TIDELIFT</text>
+  <text x="551" y="380" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">55% more likely to follow</text>
+  <text x="551" y="408" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">critical security practices</text>
+
+  <rect x="910" y="306" width="350" height="122" rx="8" fill="#ff5c73" fill-opacity="0.14" stroke="#082629" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="936" y="346" font-family="IBM Plex Mono, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="17" font-weight="600" fill="#082629">DEC 31, 2026 · SUNSET</text>
+  <text x="936" y="380" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">Lifter payouts end with</text>
+  <text x="936" y="408" font-family="IBM Plex Sans, sans-serif" font-size="20" fill="#294448">no replacement announced</text>
+
+  <!-- Notice quote bar -->
+  <rect x="140" y="452" width="1120" height="52" rx="8" fill="#fbffea" stroke="#082629" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="700" y="485" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#082629">"While we don't have a new program to announce today..." — Tidelift termination notice</text>
+</svg>

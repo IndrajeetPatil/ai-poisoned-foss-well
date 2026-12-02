@@ -14,6 +14,14 @@ A presentation about how AI-generated pull requests, new security attack surface
 
 This text file gives search engines, answer engines, and agentic assistants a concise, non-JavaScript-dependent summary of the deck's content and citation metadata. The canonical HTML page remains the primary version of the presentation.
 
+## Key claims
+
+- **The FOSS well:** Open-source maintenance depends on review labour, trust, and reciprocity; AI strains all three on top of chronically under-compensated maintainer labour.
+- **Review labour:** GitHub reached 17 million AI-generated PRs per month by March 2026 (up 325% in six months) while maintainer numbers stayed flat; `curl` paused its bug bounty, `Jazzband` sunsetted in March 2026, and projects such as `tldraw` and `Ghostty` narrowed external PR funnels.
+- **Trust:** Bot-shaped PRs, `chardet` licence laundering, LLM package hallucinations (5.2% commercial, 21.7% open-weight in 2024), and noisy incident floods (such as `LiteLLM` #24512) erode provenance and security triage.
+- **Reciprocity:** Docs-led revenue is cracking (`Tailwind CSS` reported docs traffic down ~40%, revenue down ~80%, and 75% engineering layoffs by January 2026); direct upstream sponsorship is squeezed too, as AI-assisted PRs make the licence, provenance, and security assurances `Tidelift` paid maintainers ("lifters") to uphold harder to assess right as `Tidelift` (acquired by `Sonar` in December 2024) terminates its Lifter programme on December 31, 2026 with no announced replacement; and some commercial projects (`Cal.com`) have closed source.
+- **Room for hope and guardrails:** Accountable AI tooling (`Ghostty`, `curl` bounty reopening, `Copilot SDK` triage) reduces stewardship burden when paired with AI disclosure, provenance tooling, and upstream maintainer funding.
+
 ## Topics
 
 - open source
