@@ -5,7 +5,7 @@
 This presentation examines how AI can genuinely help open-source developers move faster, triage better, and fix real bugs, while also showing how AI-generated pull requests, synthetic issue noise, collapsing trust assumptions, licence laundering, and business-model shocks are reshaping the free and open source software movement.
 
 The deck is built with [Quarto](https://quarto.org/), rendered with RevealJS, and designed to be published as a static site.
-The slide design is inspired by the [Pydantic Logfire website](https://pydantic.dev/logfire).
+The slide design is inspired by the [Oxide Computer Company website](https://oxide.computer/); see [DESIGN.md](DESIGN.md).
 
 > [!NOTE]
 > These slides were designed for ZEISS's internal FOSS Community of Practice meeting on 24th June, 2026.
@@ -73,7 +73,7 @@ The deck text, layout, and repository-authored material are released under CC0.
 
 Third-party photographs and screenshots remain under their original terms and are included with attribution:
 
-- Title slide photograph: [Daniel Prado / Unsplash](https://unsplash.com/photos/old-wishing-well-in-a-grassy-field-with-trees-U08P3HTx3SI)
+- Title slide and social card photograph: [Daniel Prado / Unsplash](https://unsplash.com/photos/old-wishing-well-in-a-grassy-field-with-trees-U08P3HTx3SI)
 - Screenshots of articles, GitHub issues, repository pages, and websites are included for commentary, criticism, and source attribution
 
 ## Licence

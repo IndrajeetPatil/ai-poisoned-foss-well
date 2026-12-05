@@ -16,13 +16,18 @@ pull request.
 - **Design specification.** The visual design follows [DESIGN.md](DESIGN.md).
   Respect it when creating or modifying slides, components, styling, colours,
   and typography. Keep the theme `simple` and the format `revealjs`; restyle
-  through `style.css`. Inline `style` backgrounds on fenced divs reuse colours
-  already defined in `DESIGN.md` and `style.css`; do not invent new ones. New
-  widgets follow the naming patterns already in `style.css`.
+  through `style.css`. Style slides with the component classes in `style.css`
+  (`.card`, `.note`, `.takeaway`, `.source`, and the widgets), not inline
+  colours, backgrounds, or borders. New widgets use BEM-style names
+  (`block__element--modifier`) and reuse the `--deck-*` tokens.
 
-- **Image classes.** Images use semantic classes (`.hero`, `.artifact`,
-  `.illustration`) that control border, shadow, and rounding in `style.css`.
-  Check the existing CSS before adding new ones.
+- **One fact per slide.** State each fact once per slide. Cards beside a
+  screenshot or panel add context rather than restating what it shows.
+
+- **Image classes.** Images use semantic classes (`.hero`, `.artifact`) that
+  control border and rounding in `style.css`. Check the existing CSS before
+  adding new ones. Prefer native HTML panels over stylised image recreations
+  of announcements.
 
 - **Sources.** Every factual claim has a source citation at the bottom of its
   slide in a small-font centred div. Keep this pattern.

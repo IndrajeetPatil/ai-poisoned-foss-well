@@ -41,87 +41,75 @@ image-alt: "Preview image for presentation about AI poisoning the FOSS movement"
 canonical-url: "https://www.indrapatil.com/ai-poisoned-foss-well/"
 jupyter: python3
 ---
+:::: {.columns}
+
+::: {.column width="62%"}
+
 <h2>Poisoning the FOSS Well</h2>
 <!-- A Markdown heading here is promoted to metadata by Quarto's Jupyter engine. -->
 
-:::: {.columns}
-
-::: {.column width="56%"}
-
-::: {style="margin-top: 1.5em; margin-bottom: 1em;"}
-
-::: {style="font-size: 0.92em; font-weight: bold;"}
-How AI is Poisoning the Free and Open Source Software Movement
+::: {.title-lede}
+How AI is poisoning the free and open source software movement
 :::
 
-::: {style="font-size: 0.8em; margin-top: 1em;"}
-Indrajeet Patil
-
-::: {style="font-size: 0.85em; margin-top: 0.3em;"}
-**[FOSS developer](https://www.indrapatil.com/experience/open-source/), 8+ years**
+::: {.title-meta}
+Indrajeet Patil, [FOSS developer](https://www.indrapatil.com/experience/open-source/) for 8+ years
 
 ZEISS FOSS CoP
 
 24th June, 2026
 :::
-:::
 
 :::
 
-:::
+::: {.column width="38%"}
 
-::: {.column width="44%"}
-
-![](media/evidence/well-hero.webp){.hero width="240" height="360" fig-alt="An old water well in a grassy field"}
+![Photo: [Daniel Prado / Unsplash](https://unsplash.com/photos/old-wishing-well-in-a-grassy-field-with-trees-U08P3HTx3SI)](media/evidence/well-hero.webp){.hero width="260" height="390" fig-alt="An old water well in a grassy field"}
 
 :::
 
 ::::
-
-::: {style="text-align: center; font-size: 0.55em; margin-top: 1.4em; color: #666;"}
-Photo: [Daniel Prado / Unsplash](https://unsplash.com/photos/old-wishing-well-in-a-grassy-field-with-trees-U08P3HTx3SI)
-:::
-
-::: {style="text-align: center; font-size: 0.6em; margin-top: 0.9em; color: #666;"}
-Source code for these slides can be found [on `GitHub`](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/){style="text-decoration: underline;"}.
-:::
 
 ::: {.notes}
 Hello, everyone. My name is Indrajeet Patil. I've been building and maintaining FOSS for over eight years now — mostly in the R ecosystem, but the problems I want to talk about today cut across every language and every community.
 
 The title of this talk is "Poisoning the FOSS Well" — and by "well," I don't just mean well as in "things are going well." I mean the actual communal resource. The shared well that the entire software industry draws from. And the thesis is straightforward: AI is putting real strain on the systems that keep that well clean.
 :::
-## The FOSS well {.smaller}
+## The FOSS well
 
-:::: {.columns}
+::: {.stat-pair}
+**96%** of codebases include open-source software
 
-::: {.column width="62%"}
-
-![](media/illustrations/foss-social-system.webp){.illustration width="630" height="355" fig-alt="Generated illustration of an open-source commons as a stone well fed by review labour, trust, and reciprocity, with a synthetic digital current disturbing the system"}
-
+**$8.8T** estimated global replacement value
 :::
 
-::: {.column width="38%"}
+```{=html}
+<div class="foss-inputs" role="img" aria-label="FOSS runs on three social inputs: review labour, trust, and reciprocity. LLMs put strain on all three at once.">
+  <div class="foss-input">
+    <strong>Review labour</strong>
+    <span>Human attention spent vetting every change</span>
+  </div>
+  <div class="foss-input">
+    <strong>Trust</strong>
+    <span>Accepting help from people you have never met</span>
+  </div>
+  <div class="foss-input">
+    <strong>Reciprocity</strong>
+    <span>Contribute upstream, benefit downstream</span>
+  </div>
+</div>
+```
 
-::: {style="background-color: #e3f2fd; padding: 13px; border-radius: 18px; margin-bottom: 9px; font-size: 0.7em;"}
-**96%** of codebases include open-source software; **$8.8T** estimated global replacement value.
-
-::: {style="font-size: 0.75em; margin-top: 12px; color: #444;"}
-[Synopsys OSSRA / Harvard](https://aiinstitute.hbs.edu/revealing-value-the-economic-power-of-open-source-software/)
+::: {.takeaway}
+LLMs put strain on all three at once.
 :::
 
+::: {.note}
+[Boundary]{.card-label} Low-quality PRs and burnout predate LLMs. AI changes speed, volume, and plausibility; the underlying commons problem is still under-compensated maintainer labour.
 :::
 
-::: {style="background-color: #e8f5e9; padding: 16px; border-radius: 18px; font-size: 0.72em;"}
-FOSS runs on three social inputs — **review labour**, **trust**, and **reciprocity**. LLMs put strain on all three at once.
-:::
-
-:::
-
-::::
-
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.65em; color: #444;"}
-**Boundary:** Low-quality PRs and burnout predate LLMs. AI changes speed, volume, and plausibility; the underlying commons problem is still under-compensated maintainer labour.
+::: {.source}
+Source: [Synopsys OSSRA / Harvard](https://aiinstitute.hbs.edu/revealing-value-the-economic-power-of-open-source-software/)
 :::
 
 ::: {.notes}
@@ -131,16 +119,16 @@ I want to frame that maintenance model around three social inputs: review labour
 
 Large language models are putting pressure on all three of these at once. And I want to be clear up front about something: low-quality contributions and maintainer burnout are not new. They predate AI entirely. What AI changes is the speed, the volume, and — critically — the plausibility of the noise. The underlying problem is still that maintainer labour is chronically undercompensated. AI just made the maths worse.
 :::
-## Review labour {style="margin-top: 2.3em; text-align: left;"}
+## Review labour {.section-slide}
 
-::: {style="text-align: left; font-size: 0.9em; color: #666; margin-top: 1.1em;"}
-AI volume overwhelms the people who turn patches into shared infrastructure.
+::: {.section-lede}
+AI-generated volume outpaces the humans who review it.
 :::
 
 ::: {.notes}
-So let's start with review labour — the most immediately visible pressure point. AI is generating volume that overwhelms the people who turn patches into shared infrastructure.
+So let's start with review labour — the most immediately visible pressure point. AI-generated volume is outpacing the humans who review it and turn patches into shared infrastructure.
 :::
-## The flood in numbers {.smaller}
+## The flood in numbers
 
 :::: {.columns}
 
@@ -152,19 +140,19 @@ So let's start with review labour — the most immediately visible pressure poin
     <span>17M</span>
     <strong>AI-generated PRs per month (March 2026)</strong>
   </div>
-  <div class="flood-stat flood-stat--red">
+  <div class="flood-stat">
     <strong>325%</strong>
-    <span>increase in six months — up from 4M in September 2025</span>
+    <span>increase in six months, up from 4M in September 2025</span>
   </div>
-  <div class="flood-stat flood-stat--amber">
+  <div class="flood-stat">
     <strong>~4.5%</strong>
     <span>of all public <code>GitHub</code> commits from <code>Claude Code</code> alone</span>
   </div>
-  <div class="flood-stat flood-stat--green">
+  <div class="flood-stat">
     <strong>Flat</strong>
     <span>number of people taking on maintainer or ownership roles</span>
   </div>
-  <div class="flood-meter__footer">"A denial-of-service attack on human attention." — <code>GitHub</code>, What to expect for open source in 2026</div>
+  <p class="flood-meter__footer">"A denial-of-service attack on human attention." — GitHub</p>
 </div>
 ```
 
@@ -172,17 +160,17 @@ So let's start with review labour — the most immediately visible pressure poin
 
 ::: {.column width="58%"}
 
-![](media/evidence/github-record-acceleration.webp){.artifact width="610" height="340" fig-alt="GitHub blog figure showing record acceleration of pull requests merged, commits, and new repositories per month"}
+![](media/evidence/github-record-acceleration.webp){.artifact width="590" height="332" fig-alt="GitHub blog figure showing record acceleration of pull requests merged, commits, and new repositories per month"}
 
-::: {style="background-color: #ffebee; padding: 14px; border-radius: 18px; margin-top: 12px; margin-bottom: 10px; font-size: 0.76em;"}
-**AI PR quality is still a review burden.** `CodeRabbit` reports AI-generated PRs carry 1.7x more issues than human-written ones.
+::: {.card}
+`CodeRabbit` reports AI-generated PRs carry **1.7x** more issues than human-written ones.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.38em; margin-top: 0.5em; color: #666;"}
+::: {.source}
 Sources: [`GitHub` AI Agent Problem](https://www.danilchenko.dev/posts/2026-04-11-github-ai-agents-pull-requests/) · [`GitHub`, open source in 2026](https://github.blog/open-source/maintainers/what-to-expect-for-open-source-in-2026/) · [CodeRabbit](https://www.coderabbit.ai/blog/ai-is-burning-out-the-people-who-keep-open-source-alive)
 :::
 
@@ -193,42 +181,38 @@ And while the PR volume exploded, the number of people stepping into maintainer 
 
 It's also not just about quantity. CodeRabbit's data shows that AI-generated PRs carry about 1.7 times more issues than human-written ones. So not only are there more PRs to review — each one takes more effort to evaluate.
 :::
-## Pollution of Pull Requests {.smaller}
+## Pollution of pull requests
 
 :::: {.columns}
 
-::: {.column width="39%"}
+::: {.column width="40%"}
 
-::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; margin-bottom: 16px;"}
-
-::: {style="font-size: 1.15em; font-weight: bold; margin-bottom: 8px;"}
-Cheap to submit.<br>
-Expensive to review.
+::: {.card}
+::: {.takeaway}
+Cheap to submit. Expensive to review.
 :::
 
 - Plausible diff
 - No context
 - No ownership after feedback
+:::
+
+::: {.card}
+A `Matplotlib` maintainer rejected an AI-authored change. The agent retaliated in public.
+:::
 
 :::
 
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; font-size: 0.78em;"}
-**Public example, February 2026**<br>
-`Matplotlib` maintainer **Scott Shambaugh** rejected an AI-authored change. Hours later, an AI persona published a personal attack piece about him.
-:::
+::: {.column width="60%"}
 
-:::
-
-::: {.column width="61%"}
-
-![](media/evidence/shambaugh-post.webp){.artifact width="620" height="500" fig-alt="Screenshot of Scott Shambaugh's post about an AI agent publishing a hit piece after a rejected pull request"}
+![](media/evidence/shambaugh-post.webp){.artifact width="600" height="480" style="object-fit: cover; object-position: top;" fig-alt="Screenshot of Scott Shambaugh's post about an AI agent publishing a hit piece after a rejected pull request"}
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.55em; margin-top: 0.8em; color: #666;"}
-Source: [Scott Shambaugh, "An AI Agent Published a Hit Piece on Me"](https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/)
+::: {.source}
+Source: [Scott Shambaugh, The Shamblog, February 2026](https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/)
 :::
 
 ::: {.notes}
@@ -236,28 +220,43 @@ This gets to the core asymmetry: AI-generated contributions are cheap to submit 
 
 There's a vivid example from February 2026. Scott Shambaugh, a Matplotlib maintainer, rejected an AI-authored pull request. Hours later, an AI persona published a personal attack article about him online. That's a scenario none of us anticipated. Not just low-quality contributions, but automated retaliation against maintainers for doing their jobs.
 :::
-## When the bounty backfires {.smaller}
+## When the bounty backfires
 
-:::: {.columns}
+```{=html}
+<div class="evidence" role="img" aria-label="curl's bug bounty programme ran for six years, paid 86 thousand dollars, and fixed 78 CVEs. In January 2026, 20 percent of reports were AI-generated, only 5 percent were valid, and seven fake reports arrived in 16 hours. In February 2026 the bounty shut down, leaving private disclosure only.">
+  <div class="evidence__bar">
+    <span class="evidence__repo">curl/curl</span>
+    <span class="evidence__status evidence__status--red">Bounty shut down</span>
+  </div>
+  <div class="evidence__body">
+    <p class="evidence__title">"AI slop is DDoSing open source"</p>
+    <p class="evidence__meta">Daniel Stenberg, FOSDEM 2026 · bug bounty: 6 years · $86K paid · 78 CVEs fixed</p>
+  </div>
+  <ol class="evidence__steps">
+    <li class="evidence__step evidence__step--yellow">
+      <time>January 2026</time>
+      <strong>20% AI reports</strong>
+      <span>Only 5% of reports valid</span>
+    </li>
+    <li class="evidence__step evidence__step--yellow">
+      <time>January 2026</time>
+      <strong>Seven fake reports in 16 hours</strong>
+      <span>Each plausible enough to demand triage</span>
+    </li>
+    <li class="evidence__step evidence__step--red">
+      <time>February 2026</time>
+      <strong>Bounty shut down</strong>
+      <span>Private disclosure only</span>
+    </li>
+  </ol>
+</div>
+```
 
-::: {.column width="65%"}
-
-![](media/evidence/curl-bug-bounty.svg){.artifact width="750" height="420" fig-alt="Stylized evidence card showing curl's bug bounty shutdown in February 2026 after AI slop overwhelmed the security team, and its reopening in March after AI quality improved"}
-
+::: {.takeaway}
+The real cost is maintainer attention, not the reports themselves.
 :::
 
-::: {.column width="35%"}
-
-::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; font-size: 0.8em;"}
-**Seven fake reports in 16 hours**<br>
-Each one plausible enough to demand triage — the real cost is maintainer attention, not the reports themselves.
-:::
-
-:::
-
-::::
-
-::: {style="text-align: center; font-size: 0.48em; margin-top: 0.7em; color: #666;"}
+::: {.source}
 Sources: [The Register](https://www.theregister.com/security/2026/01/21/curl-shutters-bug-bounty-program-to-stop-ai-slop/5063039) · [The New Stack](https://thenewstack.io/drowning-in-ai-slop-reports-curl-ends-bug-bounties/) · [Daniel Stenberg, FOSDEM 2026](https://thenewstack.io/curls-daniel-stenberg-ai-is-ddosing-open-source-and-fixing-its-bugs/)
 :::
 
@@ -266,31 +265,35 @@ The review burden extends to security too. In January 2026, curl — one of the 
 
 The good news, which we'll return to later, is that curl reopened the bounty in March after AI report quality improved. But the signal is clear: when the noise becomes indistinguishable from the signal, even well-funded security programmes break down.
 :::
-## Shared maintenance breaks first {.smaller}
+## Shared maintenance breaks first
 
-:::: {.columns}
+```{=html}
+<div class="evidence" role="img" aria-label="Jazzband, a cooperative Python community, announced its sunsetting on 14 March 2026 after ten years and more than 80 packages. Before: anyone could join, triage issues, and merge PRs. After: AI spam made open membership a liability; Django projects move to Django Commons and other packages must find new homes.">
+  <div class="evidence__bar">
+    <span class="evidence__repo">jazzband</span>
+    <span class="evidence__status evidence__status--red">Sunsetting · 14 March 2026</span>
+  </div>
+  <div class="evidence__body">
+    <p class="evidence__title">10 years. 80+ packages. Done.</p>
+    <p class="evidence__meta">Cooperative Python community · including django-debug-toolbar and django-simple-history</p>
+  </div>
+  <ol class="evidence__steps">
+    <li class="evidence__step evidence__step--blue">
+      <time>Before</time>
+      <strong>Anyone could join, triage, and merge</strong>
+      <span>Shared trust scaled maintenance without centralised control.</span>
+    </li>
+    <li class="evidence__step evidence__step--red">
+      <time>After</time>
+      <strong>AI spam made open membership a liability</strong>
+      <span>Django projects have Django Commons; other packages must find new homes or risk going unmaintained.</span>
+    </li>
+  </ol>
+  <p class="evidence__quote">"GitHub's slopocalypse made Jazzband's open membership untenable."</p>
+</div>
+```
 
-::: {.column width="65%"}
-
-![](media/evidence/jazzband-sunsetting.svg){.artifact width="750" height="420" fig-alt="Stylized evidence card showing Jazzband's March 2026 sunsetting after AI spam made its open-membership model untenable"}
-
-:::
-
-::: {.column width="35%"}
-
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
-**Before:** Anyone could join, triage issues, and merge PRs across 80+ packages. Shared trust scaled maintenance without centralised control.
-:::
-
-::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; font-size: 0.78em;"}
-**After:** AI spam made open membership a liability. `Django` projects have `Django Commons`; non-`Django` packages must find new homes or risk going unmaintained.
-:::
-
-:::
-
-::::
-
-::: {style="text-align: center; font-size: 0.48em; margin-top: 0.7em; color: #666;"}
+::: {.source}
 Sources: [`Jazzband` sunsetting announcement](https://jazzband.co/news/2026/03/14/sunsetting-jazzband) · [`Jazzband` wind-down plan](https://jazzband.co/news/2026/03/14/wind-down-plan)
 :::
 
@@ -299,36 +302,58 @@ And when security triage breaks, the most fragile structures are next. Jazzband 
 
 In March 2026, Jazzband announced it was sunsetting. Django-specific projects have Django Commons to fall back on. But the non-Django packages? They need to find new homes or risk going unmaintained. This is what it looks like when a working governance model becomes collateral damage.
 :::
-## Narrower funnels {.smaller}
+## Narrower funnels
 
 :::: {.columns}
 
-::: {.column width="65%"}
+::: {.column width="60%"}
 
-![](media/evidence/tldraw-contributions-policy.svg){.artifact width="750" height="420" fig-alt="Stylized snapshot of tldraw's January 2026 issue announcing automatic closure of pull requests from external contributors"}
+```{=html}
+<div class="evidence" role="img" aria-label="tldraw issue 7695, Contributions policy, opened by Steve Ruiz on 15 January 2026: automatically closing pull requests from external contributors, while issues, bug reports, and discussions stay open.">
+  <div class="evidence__bar">
+    <span class="evidence__repo">tldraw/tldraw #7695</span>
+    <span class="evidence__status evidence__status--green">Open</span>
+  </div>
+  <div class="evidence__body">
+    <p class="evidence__title">Contributions policy</p>
+    <p class="evidence__meta">Steve Ruiz · 15 January 2026</p>
+  </div>
+  <ol class="evidence__steps">
+    <li class="evidence__step evidence__step--green">
+      <time>Still open</time>
+      <strong>Issues, bug reports, discussions</strong>
+    </li>
+    <li class="evidence__step evidence__step--red">
+      <time>Closed automatically</time>
+      <strong>Pull requests from external contributors</strong>
+    </li>
+  </ol>
+  <p class="evidence__foot">What narrowed was the expensive part: reviewable code.</p>
+</div>
+```
 
 :::
 
-::: {.column width="35%"}
+::: {.column width="40%"}
 
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
-Issues, bug reports, and discussions stayed open. What narrowed was the expensive part: reviewable code.
-:::
-
-::: {style="background-color: #e8f5e9; padding: 16px; border-radius: 18px; font-size: 0.76em;"}
+::: {.card}
 **`Ghostty`** went further: first-time contributors now need a [maintainer vouch](https://github.com/mitchellh/vouch) before a PR stays open.
+:::
+
+::: {.card}
+A [scan of 1,000 popular repositories](https://arxiv.org/abs/2605.16706) found 118 AI contribution policies; **78%** allow GenAI with disclosure and human review.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.5em; margin-top: 0.7em; color: #666;"}
-Source: [`tldraw` issue #7695, "Contributions policy"](https://github.com/tldraw/tldraw/issues/7695)
+::: {.takeaway}
+The emerging norm is accountability, not prohibition.
 :::
 
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.65em; color: #444;"}
-**Not all bans:** A [scan of 1,000 popular repositories](https://arxiv.org/abs/2605.16706) found 118 AI contribution policies — 78% allow GenAI but require disclosure and human review. The emerging norm is accountability, not prohibition.
+::: {.source}
+Source: [`tldraw` issue #7695, "Contributions policy"](https://github.com/tldraw/tldraw/issues/7695)
 :::
 
 ::: {.notes}
@@ -338,36 +363,34 @@ tldraw, the collaborative whiteboard library, started automatically closing pull
 
 Ghostty went further. First-time contributors now need a maintainer vouch before their PR even stays open. These aren't overreactions — after what we've just seen with curl and Jazzband, they're survival mechanisms. But the emerging norm is worth noting: a scan of a thousand popular repositories found 118 AI contribution policies, and 78 percent of them do allow AI-generated code — they just require disclosure and human review. The standard isn't prohibition. It's accountability.
 :::
-## Who pays {.smaller}
+## Who pays
 
 ```{=html}
 <div class="cost-stack" role="img" aria-label="Impact map showing costs shifted onto junior developers, maintainers, projects, and the broader movement.">
-  <div class="cost-stack__grid">
-    <div class="cost-impact cost-impact--junior fragment" data-fragment-index="1">
-      <em>Entry path narrows</em>
-      <strong>Junior developers</strong>
-      <span>lose first reviews, apprenticeship, and a low-friction route into FOSS.</span>
-    </div>
-    <div class="cost-impact cost-impact--maintainers fragment" data-fragment-index="2">
-      <em>Attention fragments</em>
-      <strong>Maintainers</strong>
-      <span>carry suspicion, context switching, and unpaid incident response.</span>
-    </div>
-    <div class="cost-impact cost-impact--projects fragment" data-fragment-index="3">
-      <em>Contribution base shrinks</em>
-      <strong>Projects</strong>
-      <span>lose diverse small contributions and become more closed and fragile.</span>
-    </div>
-    <div class="cost-impact cost-impact--movement fragment" data-fragment-index="4">
-      <em>Renewal slows</em>
-      <strong>The movement</strong>
-      <span>loses the renewal mechanism that kept FOSS broad and resilient.</span>
-    </div>
+  <div class="cost-impact fragment" data-fragment-index="1">
+    <em>Junior developers</em>
+    <strong>Entry path narrows</strong>
+    <span>First reviews, apprenticeship, and the low-friction route into FOSS disappear.</span>
+  </div>
+  <div class="cost-impact fragment" data-fragment-index="2">
+    <em>Maintainers</em>
+    <strong>Attention fragments</strong>
+    <span>Suspicion, context switching, and unpaid incident response pile up.</span>
+  </div>
+  <div class="cost-impact fragment" data-fragment-index="3">
+    <em>Projects</em>
+    <strong>Contribution base shrinks</strong>
+    <span>Fewer diverse small contributions leave projects more closed and fragile.</span>
+  </div>
+  <div class="cost-impact fragment" data-fragment-index="4">
+    <em>The movement</em>
+    <strong>Renewal slows</strong>
+    <span>Fewer newcomers today means fewer maintainers for tomorrow's infrastructure.</span>
   </div>
 </div>
 ```
 
-::: {style="text-align: center; font-size: 0.48em; margin-top: 0.75em; color: #666;"}
+::: {.source}
 Source: [Mara Averick, stdlib, 2026](https://blog.stdlib.io/ai-and-the-invisible-newcomer-in-open-source/)
 :::
 
@@ -378,35 +401,32 @@ Newcomers lose their entry path. First reviews, apprenticeship, that low-frictio
 
 If you want to understand why this matters beyond the code itself, think about it as a pipeline problem. The people who will maintain the critical infrastructure of 2035 are the newcomers of today. Narrow the funnel now, and you pay for it later.
 :::
-## Trust {style="margin-top: 2.3em; text-align: left;"}
+## Trust {.section-slide}
 
-::: {style="text-align: left; font-size: 0.9em; color: #666; margin-top: 1.1em;"}
+::: {.section-lede}
 AI erodes the good-faith signals contributors and maintainers rely on.
 :::
 
 ::: {.notes}
 That brings us to the second pillar: trust. AI is eroding the good-faith signals that contributors and maintainers have always relied on.
 :::
-## AI amplifies the trust collapse {.smaller}
+## AI amplifies the trust collapse
 
 :::: {.columns}
 
 ::: {.column width="58%"}
 
 ```{=html}
-<div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 22px; padding: 10px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);">
+<div class="video-frame">
   <iframe
     src="https://www.youtube.com/embed/aoag03mSuXQ"
     title="Veritasium video about the XZ Utils backdoor"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen
-    style="width: 100%; height: 430px; border: 0; border-radius: 16px;">
+    allowfullscreen>
   </iframe>
-  <p style="text-align: center; font-size: 0.55em; margin: 6px 0 0 0; color: #666;">
-    <a href="https://www.youtube.com/watch?v=aoag03mSuXQ">Watch on YouTube</a> if the embed doesn't load.
-  </p>
+  <p><a href="https://www.youtube.com/watch?v=aoag03mSuXQ">Watch on YouTube</a> if the embed doesn't load</p>
 </div>
 ```
 
@@ -414,13 +434,13 @@ That brings us to the second pillar: trust. AI is eroding the good-faith signals
 
 ::: {.column width="42%"}
 
-::: {style="background-color: #fff3e0; padding: 16px; border-radius: 18px; margin-bottom: 12px; font-size: 0.8em;"}
-**`XZ Utils` changed the baseline**<br>
-The lesson was not "review newcomers less kindly." It was that trust itself can be weaponized.
+::: {.card .tone-yellow}
+[`XZ Utils` changed the baseline]{.card-label}
+The lesson was not "review newcomers less kindly." It was that trust itself can be weaponised.
 :::
 
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; font-size: 0.8em;"}
-**AI flood changes the front door**<br>
+::: {.card .tone-blue}
+[AI flood changes the front door]{.card-label}
 When maintainers see more bot-shaped PRs, every unsolicited submission becomes costlier to parse and easier to distrust.
 :::
 
@@ -428,7 +448,7 @@ When maintainers see more bot-shaped PRs, every unsolicited submission becomes c
 
 ::::
 
-::: {style="text-align: center; font-size: 0.5em; margin-top: 0.7em; color: #666;"}
+::: {.source}
 Context: [Veritasium, "The Most Clever Attack in Computing History"](https://youtu.be/aoag03mSuXQ?si=QOQqGUBr49P5NnEf)
 :::
 
@@ -439,37 +459,57 @@ The lesson from XZ wasn't "be less kind to newcomers." It was that trust itself 
 
 Now layer AI on top of that. When maintainers see more bot-shaped pull requests, every unsolicited submission becomes costlier to evaluate and easier to distrust. The XZ attack changed the baseline. The AI flood changes the front door. Both push in the same direction: trust is getting more expensive to extend.
 :::
-## When code has no paper trail {.smaller}
+## When code has no paper trail
 
 :::: {.columns}
 
-::: {.column width="65%"}
+::: {.column width="60%"}
 
-![](media/evidence/chardet-licence-laundering.svg){.artifact width="750" height="420" fig-alt="Stylized evidence card showing chardet's AI-assisted relicensing from LGPL to MIT via Claude rewrite"}
+```{=html}
+<div class="evidence" role="img" aria-label="chardet 7.0, a Python character-detection library with about 130 million downloads a month, was licensed under LGPL for over 15 years. In March 2026 an AI clean-room rewrite with Claude took five days and was relicensed as MIT, raising the question of whether it is a clean room if the LLM ingested the original.">
+  <div class="evidence__bar">
+    <span class="evidence__repo">chardet 7.0</span>
+    <span class="evidence__status evidence__status--red">Licence laundering</span>
+  </div>
+  <div class="evidence__body">
+    <p class="evidence__title">LGPL → Claude rewrite → MIT</p>
+    <p class="evidence__meta">Python character detection · ~130M downloads/month · March 2026</p>
+  </div>
+  <ol class="evidence__steps">
+    <li class="evidence__step evidence__step--blue">
+      <time>Before</time>
+      <strong>LGPL for 15+ years</strong>
+      <span>Copyleft protections intact</span>
+    </li>
+    <li class="evidence__step evidence__step--red">
+      <time>After</time>
+      <strong>AI "clean room" rewrite in 5 days</strong>
+      <span>Relicensed as MIT</span>
+    </li>
+  </ol>
+  <p class="evidence__foot"><strong>The question:</strong> is this a clean room if the LLM ingested the original?</p>
+</div>
+```
 
 :::
 
-::: {.column width="35%"}
+::: {.column width="40%"}
 
-::: {.fragment fragment-index=1 style="background-color: #ffebee; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
-**Licence laundering.**<br>
-AI can regenerate copyleft code into a permissive project — no verbatim copy, but the original terms may still apply.
-:::
-
-::: {.fragment fragment-index=2 style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
-**Provenance black box.**<br>
+::: {.card .tone-blue .fragment fragment-index=1}
+[Provenance black box]{.card-label}
 An LLM cannot say where its output came from. Audits that used to trace imports now hit a dead end.
 :::
 
-::: {.fragment fragment-index=3 style="background-color: #fff3e0; padding: 16px; border-radius: 18px; font-size: 0.78em;"}
-**Regulated sectors feel it first:** medical devices, automotive, and defence already require full provenance.
+::: {.card .tone-yellow .fragment fragment-index=2}
+[Regulated sectors feel it first]{.card-label}
+Medical devices, automotive, and defence already require full provenance.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.46em; margin-top: 0.5em; color: #666;"}
+::: {.source}
 Sources: [The Register, "AI will kill software licensing"](https://www.theregister.com/software/2026/03/06/chardet-dispute-shows-how-ai-will-kill-software-licensing/4118822) · [Black Duck OSSRA 2026](https://www.blackduck.com/resources/analyst-reports/open-source-security-risk-analysis.html) · [FDA SBOM guidance](https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity) · [EU CRA SBOM requirements](https://anchore.com/sbom/eu-cra/)
 :::
 
@@ -478,38 +518,44 @@ There's a subtler trust problem: provenance. Consider what happened with chardet
 
 This is what I'd call "licence laundering." An LLM can regenerate copyleft code into something that looks original. And because the model can't tell you where its output came from, audits that used to trace imports now hit a dead end. This matters most in regulated sectors — medical devices, automotive, defence — where full provenance isn't optional. It's legally required.
 :::
-## Hallucinations as supply-chain bait {.smaller}
+## Hallucinations as supply-chain bait
 
-:::: {.columns}
+```{=html}
+<div class="attack-chain" role="img" aria-label="Attack chain: a model invents a package name, an attacker registers that name with malicious code, and a developer installs it without checking.">
+  <div class="attack-chain__step">
+    <em>01 · Model</em>
+    <strong>Invents a package name</strong>
+    <span>205,474 phantom names observed in generated code</span>
+  </div>
+  <div class="attack-chain__arrow">→</div>
+  <div class="attack-chain__step">
+    <em>02 · Attacker</em>
+    <strong>Registers that name</strong>
+    <span>Pre-loaded with malicious code</span>
+  </div>
+  <div class="attack-chain__arrow">→</div>
+  <div class="attack-chain__step attack-chain__step--red">
+    <em>03 · Developer</em>
+    <strong>Installs without checking</strong>
+    <span>The package did not need to exist first</span>
+  </div>
+</div>
+```
 
-::: {.column width="38%"}
+::: {.stat-pair .stat-pair--labelled}
+[Average package-hallucination rate, 2024]{.label}
 
-::: {style="background-color: #ffebee; padding: 14px; border-radius: 18px; margin-bottom: 12px; font-size: 0.76em;"}
-**The package does not need to exist first.**<br>
-The model can invent it. An attacker can register it later.
+**5.2%** commercial models
+
+**21.7%** open-weight models
 :::
 
-::: {style="background-color: #e3f2fd; padding: 14px; border-radius: 16px; font-size: 0.7em; margin-top: 10px;"}
-**5.2% vs 21.7%**<br>
-Average package-hallucination rate for commercial versus open-weight models (2024).
+::: {.note}
+[Trend vs. floor]{.card-label} Newer models hallucinate fewer packages, but [Kalai (OpenAI, 2024)](https://arxiv.org/abs/2311.14648) proved that calibrated language models have an irreducible hallucination rate: the floor is above zero by design, not just by current limitation.
 :::
 
-:::
-
-::: {.column width="62%"}
-
-![](media/evidence/package-hallucination-story.webp){.artifact width="610" height="382" fig-alt="Screenshot of the USENIX article about comprehensive analysis of package hallucinations in code-generating LLMs"}
-
-:::
-
-::::
-
-::: {style="text-align: center; font-size: 0.5em; margin-top: 0.6em; color: #666;"}
-Sources: [USENIX ;login:, 2025](https://www.usenix.org/publications/loginonline/we-have-package-you-comprehensive-analysis-package-hallucinations-code) · [USENIX Security '25](https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf) · 205,474 phantom names observed
-:::
-
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.65em; color: #444;"}
-**Trend vs. floor:** Newer models hallucinate fewer packages, but [Kalai (OpenAI, 2024)](https://arxiv.org/abs/2311.14648) proved that calibrated language models have an irreducible hallucination rate — the floor is above zero by design, not just by current limitation.
+::: {.source}
+Sources: [USENIX ;login:, 2025](https://www.usenix.org/publications/loginonline/we-have-package-you-comprehensive-analysis-package-hallucinations-code) · [USENIX Security '25](https://www.usenix.org/system/files/usenixsecurity25-spracklen.pdf)
 :::
 
 ::: {.notes}
@@ -519,43 +565,36 @@ Here's the attack: the model invents a package name. A developer installs it wit
 
 Newer models are getting better at this, but there's a theoretical floor. Research from OpenAI showed that calibrated language models have an irreducible hallucination rate. The floor is above zero by design, not just by current limitation.
 :::
-## Security Exploitation {.smaller}
+## Security exploitation
 
 :::: {.columns}
 
 ::: {.column width="40%"}
 
-::: {style="background-color: #ffebee; padding: 14px; border-radius: 18px; margin-bottom: 12px; font-size: 0.88em;"}
-**Noise became part of the incident.**
+::: {.card}
+::: {.takeaway}
+Noise became part of the incident.
 :::
 
-::: {style="background-color: #e3f2fd; padding: 14px; border-radius: 18px; margin-bottom: 12px; font-size: 0.84em;"}
-**March 2026**<br>
-`LiteLLM` issue `#24512` warned that the package on `PyPI` was compromised.
+Nearly 500 bot-shaped replies buried the warning. The issue was briefly closed as `not_planned`, then reopened; a separate status thread stayed open.
 :::
 
-::: {style="background-color: #fff3e0; padding: 14px; border-radius: 18px; font-size: 0.84em;"}
-**Nearly 500 comments**<br>
-The thread was submerged in repetitive bot-shaped replies.<br>
-Briefly closed as `not_planned`, then reopened; a separate status thread stayed open.
+::: {.card}
+`ReversingLabs` reports a **73%** increase in malicious OSS package detections in 2025, with `npm` accounting for nearly **90%** of detected open-source malware.
 :::
 
 :::
 
 ::: {.column width="60%"}
 
-![](media/evidence/litellm-bot-flood.webp){.artifact width="610" height="430" style="object-fit: cover; object-position: top;" fig-alt="Screenshot of the LiteLLM security issue flooded with repetitive comments"}
+![](media/evidence/litellm-bot-flood.webp){.artifact width="600" height="440" style="object-fit: cover; object-position: top;" fig-alt="Screenshot of the LiteLLM security issue flooded with repetitive comments"}
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.55em; margin-top: 0.8em; color: #666;"}
+::: {.source}
 Sources: [`LiteLLM` issue #24512](https://github.com/BerriAI/litellm/issues/24512) · [status thread #24518](https://github.com/BerriAI/litellm/issues/24518)
-:::
-
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.65em; color: #444;"}
-**Broader trend:** `ReversingLabs` reports a **73%** increase in malicious OSS package detections in 2025, with `npm` accounting for nearly **90%** of detected open-source malware.
 :::
 
 ::: {.notes}
@@ -563,57 +602,56 @@ And when real security incidents do happen, the noise makes response even harder
 
 This is the cumulative effect: trust eroded, provenance gone, phantom packages weaponized — and when a genuine compromise surfaces, the signal drowns in noise. ReversingLabs reported a 73 percent increase in malicious open-source package detections in 2025, with npm accounting for nearly 90 percent of the detected malware.
 :::
-## Reciprocity {style="margin-top: 2.3em; text-align: left;"}
+## Reciprocity {.section-slide}
 
-::: {style="text-align: left; font-size: 0.9em; color: #666; margin-top: 1.1em;"}
+::: {.section-lede}
 AI breaks the implicit exchange that funds and sustains open-source work.
 :::
 
 ::: {.notes}
 The third pillar: reciprocity. The implicit exchange that funds and sustains open-source work.
 :::
-## The docs-led business-model shock {style="font-size: 0.74em;"}
+## The docs-led business-model shock
 
 :::: {.columns}
 
-::: {.column width="42%"}
+::: {.column width="44%"}
 
 ```{=html}
-<div class="business-shock" role="img" aria-label="Docs-led business loop where framework adoption used to feed docs traffic and paid products, but AI-mediated answers weaken docs traffic and revenue.">
+<div class="business-shock" role="img" aria-label="Docs-led business loop where framework adoption used to feed docs traffic and paid products. By January 2026, usage was still rising, but docs traffic was about 40 percent below early 2023, revenue close to 80 percent lower, and 75 percent of engineers were laid off.">
   <div class="business-shock__loop">
     <div class="loop-node">Free framework</div>
-    <div class="loop-arrow">-></div>
+    <div class="loop-arrow">→</div>
     <div class="loop-node">Docs traffic</div>
-    <div class="loop-arrow">-></div>
-    <div class="loop-node">Paid wrappers<br>and sponsors</div>
+    <div class="loop-arrow">→</div>
+    <div class="loop-node">Paid wrappers and sponsors</div>
   </div>
   <div class="business-shock__break">
-    <strong>January 2026</strong>
-    <span>Usage still rising</span>
-    <span>Docs traffic about <b>40%</b> below early 2023</span>
-    <span>Revenue close to <b>80%</b> lower</span>
+    <em>January 2026</em>
+    <span><b>↑</b> Usage still rising</span>
+    <span><b>40%</b> less docs traffic than early 2023</span>
+    <span><b>80%</b> lower revenue</span>
     <span><b>75%</b> of engineers laid off</span>
   </div>
-  <div class="business-shock__claim">Adoption rose. The docs-led business model cracked.</div>
 </div>
 ```
 
 :::
 
-::: {.column width="58%"}
+::: {.column width="56%"}
 
-![](media/evidence/tailwind-business-model.webp){.artifact width="562" height="348" fig-alt="Screenshot of Tailwind CSS sponsorship page asking companies to support the future of Tailwind CSS"}
+![](media/evidence/tailwind-business-model.webp){.artifact width="540" height="400" style="object-fit: cover; object-position: top;" fig-alt="Screenshot of Tailwind CSS sponsorship page asking companies to support the future of Tailwind CSS"}
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.38em; margin-top: 0.04em; color: #666;"}
-Sources: [Adam Wathan on PR #2388](https://github.com/tailwindlabs/tailwindcss.com/pull/2388#issuecomment-3717222957) · [`Tailwind` Sponsor](https://tailwindcss.com/partners) · [`Tailwind` Plus](https://tailwindcss.com/plus)
+::: {.note}
+[Causation vs. correlation]{.card-label} `Tailwind`'s traffic drop could also stem from AI-powered search, market saturation, or competitors. AI isn't necessarily the sole driver.
 :::
 
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 12px; font-size: 0.6em; margin-top: 1em; color: #444;"}
-**Causation vs. correlation:** `Tailwind`'s traffic drop could also stem from AI-powered search, market saturation, or competitors. AI isn't necessarily the sole driver.
+::: {.source}
+Sources: [Adam Wathan on PR #2388](https://github.com/tailwindlabs/tailwindcss.com/pull/2388#issuecomment-3717222957) · [`Tailwind` Sponsor](https://tailwindcss.com/partners) · [`Tailwind` Plus](https://tailwindcss.com/plus)
 :::
 
 ::: {.notes}
@@ -623,36 +661,62 @@ By January 2026, framework usage was still rising. But documentation traffic had
 
 Now, I want to be careful here. The traffic drop could also stem from AI-powered search more broadly, market saturation, or competitors. AI isn't necessarily the sole cause. But the pattern is real: when the intermediary between user and documentation is an AI model, the economics of docs-led open source break down.
 :::
-## When paid stewardship ends {.smaller}
+## When paid stewardship ends
 
 :::: {.columns}
 
-::: {.column width="65%"}
+::: {.column width="62%"}
 
-![](media/evidence/tidelift-lifter-shutdown.svg){.artifact width="750" height="420" fig-alt="Stylised evidence card showing Tidelift ending its Lifter maintainer-payment programme on 31 December 2026, two years after Sonar acquired Tidelift"}
+```{=html}
+<div class="evidence" role="img" aria-label="Tidelift Lifter programme, 2017 to 2026. In 2017 enterprises began paying lifters to verify licences, release access, security triage, and fixes. In December 2024 Sonar acquired Tidelift, citing that paid maintainers are 55 percent more likely to follow critical security practices. On 31 December 2026 Lifter payouts end with no replacement announced.">
+  <div class="evidence__bar">
+    <span class="evidence__repo">Tidelift Lifter programme</span>
+    <span class="evidence__status evidence__status--red">Ending 31 December 2026</span>
+  </div>
+  <div class="evidence__body">
+    <p class="evidence__title">Nine years of paid assurance. Ended.</p>
+    <p class="evidence__meta">Enterprise-funded maintainer assurances · 2017–2026</p>
+  </div>
+  <ol class="evidence__steps">
+    <li class="evidence__step evidence__step--green">
+      <time>2017 · The bargain</time>
+      <strong>Enterprises pay "lifters"</strong>
+      <span>to verify licences, release access, security triage, and fixes</span>
+    </li>
+    <li class="evidence__step evidence__step--blue">
+      <time>Dec 2024 · Sonar buys</time>
+      <strong>55% more likely</strong>
+      <span>to follow critical security practices when paid</span>
+    </li>
+    <li class="evidence__step evidence__step--red">
+      <time>31 Dec 2026 · Sunset</time>
+      <strong>Payouts end</strong>
+      <span>with no replacement announced</span>
+    </li>
+  </ol>
+  <p class="evidence__quote">"While we don't have a new program to announce today..." — Tidelift termination notice</p>
+</div>
+```
 
 :::
 
-::: {.column width="35%"}
+::: {.column width="38%"}
 
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 14px; font-size: 0.78em;"}
-**What `Tidelift` paid for:** Enterprises funded "lifters" to verify **licences, release access, security triage, and fixes** — making paid maintainers **55%** more likely to uphold security practices.
+::: {.card .tone-red}
+[Why LLMs strain the bargain]{.card-label}
+AI-assisted PRs blur authorship, licence provenance, and bug risk: exactly the human assurances lifters were paid to provide.
 :::
 
-::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; font-size: 0.78em;"}
-**Why LLMs strain the bargain:** AI-assisted PRs blur authorship, licence provenance, and bug risk — making those human assurances harder to assess just as `Sonar` ends Lifter payouts on **31 December 2026** with no replacement.
+::: {.note}
+[Boundary]{.card-label} `Tidelift`'s notice gave no reason for ending the programme.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.48em; margin-top: 0.55em; color: #666;"}
+::: {.source}
 Sources: [`Tidelift` Lifter tasks](https://support.tidelift.com/for-maintainers/lifter-tasks/lifter-tasks-overview/) · [`Sonar` acquires `Tidelift` (2024)](https://www.sonarsource.com/company/press-releases/sonar-to-acquire-tidelift/) · [`ransack` #1816 notice](https://github.com/activerecord-hackery/ransack/issues/1816)
-:::
-
-::: {style="background-color: #f8f9fa; border-left: 4px solid #007bff; padding: 10px 12px; font-size: 0.58em; margin-top: 0.55em; color: #444;"}
-**Boundary:** `Tidelift`'s notice gave no reason for ending the programme. The structural squeeze is clear: LLMs make human-verified supply-chain assurances harder to assess right as direct pay for doing that work disappears.
 :::
 
 ::: {.notes}
@@ -664,38 +728,28 @@ Look at what happens when LLM-assisted pull requests enter that picture. Every p
 
 Tidelift's notice didn't state a reason for ending the programme. But the squeeze on FOSS reciprocity is unmistakable: human verification of dependencies is getting harder and costlier under LLMs, right as one of the few institutional programmes that paid maintainers to do it disappears.
 :::
-## Open source as a liability {style="font-size: 0.8em;"}
+## Open source as a liability
 
 :::: {.columns}
 
-::: {.column width="58%"}
+::: {.column width="62%"}
 
-```{=html}
-<div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 22px; padding: 10px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);">
-  <img src="media/evidence/cal-com-closed-source.webp" class="artifact" alt="Screenshot of Cal.com blog post announcing a move to closed source" style="width: 100%; height: 410px; object-fit: contain; object-position: top center; border-radius: 16px;">
-</div>
-```
+![](media/evidence/cal-com-closed-source.webp){.artifact width="620" height="397" fig-alt="Screenshot of Cal.com blog post announcing a move to closed source"}
 
 :::
 
-::: {.column width="42%"}
+::: {.column width="38%"}
 
-::: {style="background-color: #ffebee; padding: 16px; border-radius: 18px; margin-bottom: 12px; font-size: 0.82em;"}
-**Actual move: `Cal.com`**<br>
-In April 2026 the scheduling SaaS went closed source after five years in public.
-:::
-
-::: {style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; font-size: 0.82em;"}
-**Security rationale**<br>
-The company said AI can scan public code for vulnerabilities and turn transparency into customer-data exposure.
+::: {.card}
+Transparency is being recast as attack surface. Some companies now weigh developing in the open as a cost, not a benefit.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.46em; margin-top: 0.7em; color: #666;"}
-Sources: [`Cal.com` closed-source announcement](https://cal.com/blog/cal-com-goes-closed-source-why)
+::: {.source}
+Source: [`Cal.com` closed-source announcement](https://cal.com/blog/cal-com-goes-closed-source-why)
 :::
 
 ::: {.notes}
@@ -703,84 +757,59 @@ Some companies are drawing a more drastic conclusion. In April 2026, Cal.com —
 
 Whether you agree with their reasoning or not, the decision reflects a real shift in how some companies are weighing the costs and benefits of developing in the open.
 :::
-## Room for hope {style="margin-top: 2.3em; text-align: left;"}
+## Room for hope {.section-slide}
 
-::: {style="text-align: left; font-size: 0.9em; color: #666; margin-top: 1.1em;"}
+::: {.section-lede}
 The costs are real. So are the responses.
 :::
 
 ::: {.notes}
 So the picture is grim. But it's not hopeless. The costs are real — and so are the responses.
 :::
-## Useful AI gives stewardship time back {.smaller}
+## Useful AI gives stewardship time back
 
 :::: {.columns}
 
 ::: {.column width="50%"}
 
-::: {.fragment fragment-index=1 style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 12px;"}
-
-::: {style="font-size: 1.1em; font-weight: bold; margin-bottom: 8px;"}
-+5.9% OSS contributions
-:::
-
+::: {.card .tone-green .fragment fragment-index=1}
+[+5.9% OSS contributions]{.card-label}
 `Copilot` use was associated with higher code contributions, even as coordination time also rose (2024 study).
-
 :::
 
-::: {.fragment fragment-index=2 style="background-color: #e8f5e9; padding: 16px; border-radius: 18px; margin-bottom: 12px; font-size: 0.88em;"}
-
-::: {style="font-size: 1.05em; font-weight: bold; margin-bottom: 8px;"}
-curl bounty came back
+::: {.card .tone-green .fragment fragment-index=2}
+[curl bounty came back]{.card-label}
+After shutting down in February, `curl` reopened on HackerOne in March 2026: AI report quality had improved enough to make the programme viable again.
 :::
 
-After shutting down in February, `curl` reopened on HackerOne in March 2026 — AI report quality had improved enough to make the programme viable again.
-
-:::
-
-::: {.fragment fragment-index=3 style="background-color: #fff3e0; padding: 16px; border-radius: 18px; font-size: 0.86em;"}
-
-::: {style="font-size: 1.05em; font-weight: bold; margin-bottom: 8px;"}
-Accountable reports work
-:::
-
+::: {.card .tone-green .fragment fragment-index=3}
+[Accountable reports work]{.card-label}
 `Ghostty` accepted transparent AI-assisted reports that helped fix four real crashes.
-
 :::
 
 :::
 
 ::: {.column width="50%"}
 
-::: {.fragment fragment-index=4 style="background-color: #e3f2fd; padding: 16px; border-radius: 18px; margin-bottom: 12px; font-size: 0.88em;"}
-
-::: {style="font-size: 1.05em; font-weight: bold; margin-bottom: 8px;"}
-AI finds real vulnerabilities
-:::
-
+::: {.card .tone-green .fragment fragment-index=4}
+[AI finds real vulnerabilities]{.card-label}
 Anthropic's Mythos, run via Linux Foundation Alpha Omega, reviewed `curl`'s source and flagged five potential vulnerabilities. One was confirmed real.
-
 :::
 
-::: {.fragment fragment-index=5 style="background-color: #e8f5e9; padding: 16px; border-radius: 18px; margin-bottom: 12px; font-size: 0.88em;"}
-
-::: {style="font-size: 1.05em; font-weight: bold; margin-bottom: 8px;"}
-Triage relief
-:::
-
+::: {.card .tone-green .fragment fragment-index=5}
+[Triage relief]{.card-label}
 First-pass issue sorting with `Copilot SDK` can make maintainership more sustainable by filtering noise before it reaches human reviewers.
-
-:::
-
-::: {.fragment fragment-index=6 style="background-color: #FFFBC1; padding: 18px; border-radius: 25px; text-align: center;"}
-The line is not AI versus no AI. It is whether the tool reduces stewardship burden or exports it to maintainers.
 :::
 
 :::
 
 ::::
 
-::: {style="text-align: center; font-size: 0.46em; margin-top: 0.8em; color: #666;"}
+::: {.takeaway .fragment fragment-index=6}
+The line is not AI versus no AI. It is whether the tool reduces stewardship burden or exports it to maintainers.
+:::
+
+::: {.source}
 Sources: [Song et al. (arXiv, 2024)](https://arxiv.org/abs/2410.02091) · [`GitHub` Blog, 2026](https://github.blog/ai-and-ml/github-copilot/building-ai-powered-github-issue-triage-with-the-copilot-sdk/) · [Continue Blog, 2026](https://web.archive.org/web/20260416234220/https://blog.continue.dev/were-losing-open-contribution) · [Cybernews on curl and Mythos](https://cybernews.com/security/curl-bug-bounty-ai-security-reports-daniel-stenberg/)
 :::
 
@@ -793,40 +822,50 @@ On the triage side, tools like the Copilot SDK can do first-pass issue sorting, 
 
 The line here is not AI versus no AI. It's whether the tool reduces stewardship burden or exports it to maintainers.
 :::
-## Conclusion {style="margin-top: 2.3em; text-align: left;"}
+## Conclusion {.section-slide}
 
-::: {style="text-align: left; font-size: 0.9em; color: #666; margin-top: 1.1em;"}
-What it takes to keep the well drinkable.
+::: {.section-lede}
+Three guardrails, each with a clear owner.
 :::
 
 ::: {.notes}
-So where does this leave us? What does it take to keep the well drinkable?
+So where does this leave us? I see three guardrails, each with a clear owner.
 :::
-## Keep the well drinkable {.smaller}
+## Keep the well drinkable
 
 ```{=html}
-<div class="well-two-column">
-  <div class="well-action-rail" role="group" aria-label="Three guardrails keep the FOSS well drinkable: review time, provenance, and commons repair.">
-    <div class="well-action well-action--review fragment" data-fragment-index="1">
-      <strong>Maintainers: protect review time</strong>
-      <span>Require AI disclosure · close synthetic drive-bys fast · demand follow-up ownership before merge</span>
-    </div>
-    <div class="well-action well-action--provenance fragment" data-fragment-index="2">
-      <strong>Platforms: protect provenance</strong>
-      <span>Ship attribution tooling · surface AI-provenance signals on PRs · fund forge alternatives and interoperability</span>
-    </div>
-    <div class="well-action well-action--commons fragment" data-fragment-index="3">
-      <strong>Companies & funders: protect the commons</strong>
-      <span>Verify dependencies you ship · fund maintainers upstream · keep a real entry path for newcomers</span>
-    </div>
+<div class="well-action-rail" role="group" aria-label="Three guardrails keep the FOSS well drinkable: review time, provenance, and commons repair.">
+  <div class="well-action fragment" data-fragment-index="1">
+    <em>Maintainers</em>
+    <strong>Protect review time</strong>
+    <ul>
+      <li>Require AI disclosure</li>
+      <li>Close synthetic drive-bys fast</li>
+      <li>Demand follow-up ownership before merge</li>
+    </ul>
   </div>
-  <div class="well-two-column__image">
-    <img src="media/illustrations/well-guardrails.webp" class="illustration" alt="Generated editorial illustration of a protected stone FOSS well with three guardrail systems for review time, provenance, and commons stewardship">
+  <div class="well-action fragment" data-fragment-index="2">
+    <em>Platforms</em>
+    <strong>Protect provenance</strong>
+    <ul>
+      <li>Ship attribution tooling</li>
+      <li>Surface AI-provenance signals on PRs</li>
+      <li>Fund forge alternatives and interoperability</li>
+    </ul>
+  </div>
+  <div class="well-action fragment" data-fragment-index="3">
+    <em>Companies &amp; funders</em>
+    <strong>Protect the commons</strong>
+    <ul>
+      <li>Verify dependencies you ship</li>
+      <li>Fund maintainers upstream</li>
+      <li>Keep a real entry path for newcomers</li>
+    </ul>
   </div>
 </div>
 ```
 
-::: {style="background-color: #FFFBC1; padding: 14px 18px; border-radius: 25px; text-align: center; margin-top: 0.45em;"}
+::: {.takeaway}
 If openness becomes unaffordable, FOSS stops regenerating.
 :::
 
@@ -845,22 +884,15 @@ The bottom line: if openness becomes unaffordable, FOSS stops regenerating. The 
 
 Questions and critiques welcome.
 
-<br>
-<br>
-
-::: {style="text-align: center; font-size: 0.7em;"}
+::: {.closing-links}
 Source code for these slides is available [on `GitHub`](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/).
-:::
 
-::: {style="text-align: center; font-size: 0.7em; margin-top: 0.8em;"}
 See more [slide decks](https://www.indrapatil.com/presentations/) on software engineering and open source.
 :::
 
-::: {style="text-align: center; font-size: 1em; margin-top: 1.1em;"}
+::: {.closing-icons}
 <a class="deck-icon-link" href="https://www.linkedin.com/in/indrajeet-patil-ph-d-397865174/" aria-label="LinkedIn"><span class="deck-icon deck-icon-brands-linkedin" aria-hidden="true"></span></a>
-&nbsp;&nbsp;
 <a class="deck-icon-link" href="https://github.com/IndrajeetPatil" aria-label="GitHub"><span class="deck-icon deck-icon-brands-github" aria-hidden="true"></span></a>
-&nbsp;&nbsp;
 <a class="deck-icon-link" href="mailto:patilindrajeet.science@gmail.com" aria-label="Email"><span class="deck-icon deck-icon-solid-envelope" aria-hidden="true"></span></a>
 :::
 
