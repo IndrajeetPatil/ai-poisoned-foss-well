@@ -302,7 +302,8 @@ body,
   margin-right: 0.8em;
 }
 
-.reveal .source {
+.reveal .source,
+.reveal .title-caption {
   margin-top: 0.9em;
   color: var(--deck-text-faint);
   font-size: 0.42em;
@@ -310,7 +311,13 @@ body,
   text-align: center;
 }
 
-.reveal .source p {
+.reveal .title-caption {
+  margin-top: 2em;
+  font-size: 0.44em;
+}
+
+.reveal .source p,
+.reveal .title-caption p {
   margin: 0;
 }
 
