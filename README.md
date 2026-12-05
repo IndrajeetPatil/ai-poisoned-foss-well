@@ -12,7 +12,7 @@ The slides are available here:<br>
 
 ## Running locally
 
-Install [just](https://github.com/casey/just) (`brew install just` on macOS), then install the dependencies and preview the slides locally:
+Install [uv](https://docs.astral.sh/uv/), [Quarto](https://quarto.org/), and [just](https://github.com/casey/just) (`brew install just` on macOS), then install the dependencies and preview the slides locally:
 
 ```bash
 just install
