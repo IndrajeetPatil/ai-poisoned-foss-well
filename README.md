@@ -74,7 +74,6 @@ The deck text, layout, and repository-authored material are released under CC0.
 Third-party photographs and screenshots remain under their original terms and are included with attribution:
 
 - Title slide photograph: [Daniel Prado / Unsplash](https://unsplash.com/photos/old-wishing-well-in-a-grassy-field-with-trees-U08P3HTx3SI)
-- "Why LLMs tilt the field" photograph: [Maxim Tolchinskiy / Unsplash](https://unsplash.com/photos/oil-is-polluting-the-surface-of-the-water-Gt4DBSXqySc)
 - Screenshots of articles, GitHub issues, repository pages, and websites are included for commentary, criticism, and source attribution
 
 ## Licence
