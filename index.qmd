@@ -54,10 +54,6 @@ How AI is poisoning the free and open source software movement
 
 ::: {.title-meta}
 Indrajeet Patil, [FOSS developer](https://www.indrapatil.com/experience/open-source/) for 8+ years
-
-ZEISS FOSS CoP
-
-24th June, 2026
 :::
 
 :::
@@ -69,6 +65,10 @@ ZEISS FOSS CoP
 :::
 
 ::::
+
+::: {.title-caption}
+These slides were first presented at ZEISS's internal FOSS Community of Practice meeting on 24th June, 2026, and have been updated since.
+:::
 
 ::: {.notes}
 Hello, everyone. My name is Indrajeet Patil. I've been building and maintaining FOSS for over eight years now — mostly in the R ecosystem, but the problems I want to talk about today cut across every language and every community.

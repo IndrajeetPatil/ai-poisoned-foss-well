@@ -12,6 +12,8 @@ Language: en
 
 A presentation about how AI-generated pull requests, new security attack surfaces, and collapsing trust are poisoning the FOSS movement.
 
+These slides were first presented at ZEISS's internal FOSS Community of Practice meeting on 24th June, 2026, and have been updated since.
+
 This text file gives search engines, answer engines, and agentic assistants a concise, non-JavaScript-dependent summary of the deck's content and citation metadata. The canonical HTML page remains the primary version of the presentation.
 
 ## Key claims
