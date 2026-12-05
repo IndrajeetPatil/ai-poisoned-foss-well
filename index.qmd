@@ -887,13 +887,7 @@ Questions and critiques welcome.
 ::: {.closing-links}
 Source code for these slides is available [on `GitHub`](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/).
 
-See more [slide decks](https://www.indrapatil.com/presentations/) on software engineering and open source.
-:::
-
-::: {.closing-icons}
-<a class="deck-icon-link" href="https://www.linkedin.com/in/indrajeet-patil-ph-d-397865174/" aria-label="LinkedIn"><span class="deck-icon deck-icon-brands-linkedin" aria-hidden="true"></span></a>
-<a class="deck-icon-link" href="https://github.com/IndrajeetPatil" aria-label="GitHub"><span class="deck-icon deck-icon-brands-github" aria-hidden="true"></span></a>
-<a class="deck-icon-link" href="mailto:patilindrajeet.science@gmail.com" aria-label="Email"><span class="deck-icon deck-icon-solid-envelope" aria-hidden="true"></span></a>
+Learn more about me and my work on [my website](https://www.indrapatil.com/), and explore [other presentations](https://www.indrapatil.com/presentations/) if you liked this one.
 :::
 
 ::: {.notes}
