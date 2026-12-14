@@ -1,6 +1,6 @@
 # Poisoning the FOSS Well
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/actions/workflows/build-presentation-python.yaml/badge.svg)](https://github.com/IndrajeetPatil/ai-poisoned-foss-well/actions/workflows/build-presentation-python.yaml)
 
 This presentation examines how AI can genuinely help open-source developers move faster, triage better, and fix real bugs, while also showing how AI-generated pull requests, synthetic issue noise, collapsing trust assumptions, licence laundering, and business-model shocks are reshaping the free and open source software movement.
 
