@@ -28,7 +28,12 @@ format:
 execute:
   echo: true
   eval: false
-keywords: ["open-source", "foss", "ai", "software-security", "maintainers"]
+keywords:
+  - "open-source"
+  - "foss"
+  - "ai"
+  - "software-security"
+  - "maintainers"
 description-meta: "A presentation about how AI-generated pull requests, new security attack surfaces, and collapsing trust are poisoning the FOSS movement."
 license: "CC0 1.0 Universal"
 pagetitle: "Poisoning the FOSS Well"
